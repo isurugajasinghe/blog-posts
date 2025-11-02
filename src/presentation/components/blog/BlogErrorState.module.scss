@@ -1,0 +1,42 @@
+@use '@/shared/styles/variables';
+@use '@/shared/styles/mixins';
+
+.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  text-align: center;
+
+  &__title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--color-error-active);
+  }
+
+  &__message {
+    color: var(--color-error-active);
+    margin-bottom: 1.5rem;
+  }
+
+  &__button {
+    padding: 0.75rem 1.5rem;
+    background-color: var(--color-primary-active);
+    color: var(--text-white);
+    border: none;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+
+    &:hover {
+      background-color: var(--color-primary-active-hover);
+    }
+
+    &:active {
+      background-color: var(--color-primary-active-pressed);
+    }
+  }
+}

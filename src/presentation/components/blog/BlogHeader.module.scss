@@ -1,0 +1,18 @@
+@use '@/shared/styles/variables';
+@use '@/shared/styles/mixins';
+
+.blogHeader {
+  margin-bottom: 2rem;
+
+  &__title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--foreground);
+
+    @include mixins.breakpoint(md-down) {
+      font-size: 1.875rem;
+    }
+  }
+}
+

@@ -1,0 +1,66 @@
+:root {
+  // Background Colors
+  --background: #ffffff;
+  --foreground: #171717;
+  --card-background: #ffffff;
+  --background-hover: #f9fafb;
+  --background-disabled: #f3f4f6;
+  --background-skeleton: #f3f4f6;
+  
+  // Text Colors
+  --text-primary: #000000;
+  --text-secondary: #666666;
+  --text-muted: #6b7280;
+  --text-light: #ededed;
+  --text-white: #f7fafc;
+  
+  // Border Colors
+  --border-primary: #6b7280;
+  --border-secondary: #d1d5db;
+  --border-disabled: #666666;
+  --border-light: rgba(0, 0, 0, 0.1);
+  
+  // Badge Colors
+  --badge-background: #dbeafe;
+  --badge-text: #1e40af;
+  
+  // State Colors
+  --color-primary: #2563eb;
+  --color-primary-hover: #3b82f6;
+  --color-primary-active: #0d6efd;
+  --color-primary-active-hover: #0b5ed7;
+  --color-primary-active-pressed: #0a58ca;
+  --color-primary-light: rgba(13, 110, 253, 0.1);
+  --color-error: #dc2626;
+  --color-error-active: #dc3545;
+  
+  // Gradient Colors
+  --gradient-primary-start: #4c51bf;
+  --gradient-primary-end: #5a3d8a;
+  
+  // Shadows
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  
+  // Border Radius
+  --border-radius-sm: 0.25rem;
+  --border-radius-md: 0.5rem;
+  --border-radius-lg: 0.75rem;
+  
+  // Font Sizes
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+  
+  // Font Weights
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+}

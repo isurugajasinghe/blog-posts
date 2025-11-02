@@ -1,0 +1,27 @@
+@use '@/shared/styles/mixins';
+
+.pagination {
+  margin-top: 3rem;
+  width: 100%;
+
+  &__desktop {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+
+    @include mixins.breakpoint(md-down) {
+      display: none;
+    }
+  }
+
+  &__mobile {
+    display: none;
+    justify-content: center;
+    width: 100%;
+
+    @include mixins.breakpoint(md-down) {
+      display: flex;
+    }
+  }
+}
+

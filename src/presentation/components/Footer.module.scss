@@ -1,0 +1,29 @@
+@use '@/shared/styles/mixins';
+
+.footer {
+  background: var(--background);
+  border-top: 1px solid var(--border-secondary);
+  padding: 1rem;
+}
+
+.container {
+  margin: 0rem auto;
+  padding: 0rem 0rem;
+}
+
+.content {
+  display: flex;
+
+  @include mixins.breakpoint(sm-down) {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.copyright {
+  p {
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+    margin: 0px;
+  }
+}
